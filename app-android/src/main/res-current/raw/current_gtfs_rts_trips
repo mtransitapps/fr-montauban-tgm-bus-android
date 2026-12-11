@@ -1,0 +1,79 @@
+2101,0,'Croix Segaud',21
+2100,0,'Pole Jaures',21
+2201,0,'Marronniers',22
+2200,0,'Pole Jaures',22
+2301,0,'Croix Segaud',23
+2300,0,'Pole Jaures',23
+2401,0,'Ecole Gasseras',24
+2400,0,'Pole Jaures',24
+2501,0,'Nivelle',25
+2500,0,'Pole Jaures',25
+2600,0,'Pole Jaures',26
+2601,0,'Talicous',26
+2701,0,'Pegas',27
+2700,0,'Pole Jaures',27
+3101,0,'Lot St-Hippolyte',31
+3100,0,'Pole Fobio',31
+3201,0,'Chemin Labarthe',32
+3200,0,'Pole Fobio',32
+3301,0,'Aiguillons',33
+3300,0,'Pole Fobio',33
+3401,0,'Les Garrigues',34
+3400,0,'Pole Fobio',34
+4201,0,'Chemin Guiral',42
+4200,0,'Pole Fobio',42
+4301,0,'Belluc',43
+4300,0,'Pole Fobio',43
+4401,0,'Caprais',44
+4400,0,'Pole Fobio',44
+4501,0,'Carretou',45
+4500,0,'Pole Fobio',45
+4601,0,'Cité Bellevue',46
+4600,0,'Pole Fobio',46
+1000000,0,'Gare Sncf',10000
+1000001,0,'Ramierou',10000
+2000001,0,'Aussonne',20000
+2000000,0,'Floralies/Lycee Theas',20000
+3000000,0,'Bressols Chemin Grenade',30000
+3000001,0,'Prax Paris S',30000
+4000001,0,'Chemin Blazy',40000
+4000000,0,'Sapiac',40000
+5000000,0,'Canteloube',50000
+5000001,0,'Lycee Capou',50000
+6000001,0,'Chemin Birac',60000
+6000000,0,'Montbeton Pl Alibert',60000
+7000001,0,'Gare Sncf',70000
+7000000,0,'Pont Chaume P+r',70000
+8000001,0,'Frezal',80000
+8000000,0,'Ramierou',80000
+13000000,0,'Parking Eurythmie',130000
+16131801,0,'Aussonne',161318
+16131800,0,'Gare Sncf',161318
+201400100,0,'Bressols Chemin Grenade',2014001
+201400200,0,'Bressols Chemin Grenade',2014002
+201400300,0,'Bressols Chemin Grenade',2014003
+201400400,0,'Bressols Chemin Grenade',2014004
+201400500,0,'Bressols Chemin Grenade',2014005
+211492201,0,'Gare Sncf',2114922
+211492200,0,'Universite',2114922
+1400000100,0,'Lycee Capou',14000001
+1400000101,0,'Pole Fobio',14000001
+1400000200,0,'College Azana',14000002
+1400000201,0,'Pole Fobio',14000002
+1400000300,0,'CFA',14000003
+1400000301,0,'Pole Fobio',14000003
+1400000401,0,'Pole Fobio',14000004
+1400000400,0,'St Theodard',14000004
+1400000500,0,'Notre Dame',14000005
+1400000501,0,'Pole Fobio',14000005
+1400000600,0,'Lycee Theas',14000006
+1400000601,0,'Pole Fobio',14000006
+1400001000,0,'Pole Fobio',14000010
+1400001001,0,'Pole Jaures',14000010
+1400001100,0,'CFA',14000011
+1400001101,0,'Pole Jaures',14000011
+1400001200,0,'College Olympe Gouge',14000012
+1400001201,0,'Pole Jaures',14000012
+1400001301,0,'Pole Jaures',14000013
+1600000100,0,'Bressols Ecole Primaire',16000001
+1600000200,0,'Bressols Ecole Primaire',16000002
