@@ -1,9 +1,31 @@
 {
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
+    "route_id_cleanup_regex": "(-\\d{2})$",
+    "route_id_cleanup_regex_comment": "Remove trailing '-00' patterns from route IDs",
+    "route_short_name_to_route_id_configs": [
+        {
+            "route_short_name": "PMR",
+            "route_id": 161318
+        },
+        {
+            "route_short_name": "UNIV",
+            "route_id": 2114922
+        }
+    ],
+    "route_id_previous_char_configs": [
+        {
+            "char": "TAD",
+            "id_part": 2014000
+        }
+    ],
     "default_route_long_name_enabled": true,
     "direction_finder_enabled": true,
+    "trip_id_cleanup_regex_not": "(2\\d{3}-)+",
+    "trip_id_cleanup_regex_comment": "Remove 4-digit '2000-' year patterns from trip IDs",
     "trip_headsign_remove_via": true,
     "trip_headsign_cleaners": [],
+    "use_stop_id_hash_code": true,
+    "use_stop_id_hash_code_comment": "Stop IDs are just stop names but slightly shorter",
     "stop_name_cleaners": []
 }
