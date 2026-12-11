@@ -20,6 +20,184 @@
         }
     ],
     "default_route_long_name_enabled": true,
+    "route_colors": [
+        {
+            "route_short_name": "21",
+            "color": "A84689"
+        },
+        {
+            "route_short_name": "22",
+            "color": "DA3232"
+        },
+        {
+            "route_short_name": "23",
+            "color": "284D8E"
+        },
+        {
+            "route_short_name": "24",
+            "color": "57478C"
+        },
+        {
+            "route_short_name": "25",
+            "color": "57BDDC"
+        },
+        {
+            "route_short_name": "26",
+            "color": "61B345"
+        },
+        {
+            "route_short_name": "27",
+            "color": "646028"
+        },
+        {
+            "route_short_name": "31",
+            "color": "64B877"
+        },
+        {
+            "route_short_name": "32",
+            "color": "264E90"
+        },
+        {
+            "route_short_name": "33",
+            "color": "A24C8E"
+        },
+        {
+            "route_short_name": "34",
+            "color": "F2B13A"
+        },
+        {
+            "route_short_name": "42",
+            "color": "E47431"
+        },
+        {
+            "route_short_name": "43",
+            "color": "60B568"
+        },
+        {
+            "route_short_name": "44",
+            "color": "305A9A"
+        },
+        {
+            "route_short_name": "45",
+            "color": "DD2D76"
+        },
+        {
+            "route_short_name": "46",
+            "color": "BFCC2C"
+        },
+        {
+            "route_short_name": "A",
+            "color": "B41C21"
+        },
+        {
+            "route_short_name": "B",
+            "color": "00662F"
+        },
+        {
+            "route_short_name": "C",
+            "color": "4997D8"
+        },
+        {
+            "route_short_name": "D",
+            "color": "A1AA3C"
+        },
+        {
+            "route_short_name": "E",
+            "color": "452670"
+        },
+        {
+            "route_short_name": "F",
+            "color": "B7823A"
+        },
+        {
+            "route_short_name": "G",
+            "color": "F3BA32"
+        },
+        {
+            "route_short_name": "H",
+            "color": "E65E31"
+        },
+        {
+            "route_short_name": "M",
+            "color": "CF1E6E"
+        },
+        {
+            "route_short_name": "N1",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "N10",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "N11",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "N12",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "N13",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "N2",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "N3",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "N4",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "N5",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "N6",
+            "color": "317B57"
+        },
+        {
+            "route_short_name": "P1",
+            "color": "EA8837"
+        },
+        {
+            "route_short_name": "P2",
+            "color": "EA8837"
+        },
+        {
+            "route_short_name": "PMR",
+            "color": "B41C21"
+        },
+        {
+            "route_short_name": "TAD1",
+            "color": "B41C21"
+        },
+        {
+            "route_short_name": "TAD2",
+            "color": "B41C21"
+        },
+        {
+            "route_short_name": "TAD3",
+            "color": "B41C21"
+        },
+        {
+            "route_short_name": "TAD4",
+            "color": "B41C21"
+        },
+        {
+            "route_short_name": "TAD5",
+            "color": "B41C21"
+        },
+        {
+            "route_short_name": "UNIV",
+            "color": "B41C21"
+        }
+    ],
     "direction_finder_enabled": true,
     "trip_id_cleanup_regex_not": "(2\\d{3}-)+",
     "trip_id_cleanup_regex_comment": "Remove 4-digit '2000-' year patterns from trip IDs",
